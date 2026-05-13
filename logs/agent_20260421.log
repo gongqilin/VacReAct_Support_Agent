@@ -1,0 +1,77 @@
+2026-04-21 20:38:46,983 - agent - ERROR -file_handler.py:33 - [listdir_with_allowed_type]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data不是文件夹
+2026-04-21 20:46:58,435 - agent - ERROR -file_handler.py:33 - [listdir_with_allowed_type]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data不是文件夹
+2026-04-21 20:48:14,287 - agent - ERROR -file_handler.py:33 - [listdir_with_allowed_type]data不是文件夹
+2026-04-21 20:48:51,658 - agent - ERROR -file_handler.py:33 - [listdir_with_allowed_type]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data不是文件夹
+2026-04-21 20:51:27,164 - agent - ERROR -file_handler.py:33 - [listdir_with_allowed_type]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data不是文件夹
+2026-04-21 20:57:41,466 - agent - ERROR -file_handler.py:33 - [listdir_with_allowed_type]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data不是文件夹
+2026-04-21 20:59:11,369 - agent - ERROR -vector_store.py:83 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\扫地机器人100问.pdf加载失败：`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "D:\code\python\AI大模型RAG与智能体开发\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\code\python\AI大模型RAG与智能体开发\Agent项目\rag\vector_store.py", line 67, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\code\python\AI大模型RAG与智能体开发\Agent项目\rag\vector_store.py", line 50, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\code\python\AI大模型RAG与智能体开发\Agent项目\utils\file_handler.py", line 43, in pdf_loader
+    return PyPDFLoader(filepath, passwd).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\code\python\AI大模型RAG与智能体开发\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\code\python\AI大模型RAG与智能体开发\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\code\python\AI大模型RAG与智能体开发\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+        "`pypdf` package not found, please install it with `pip install pypdf`"
+    )
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-04-21 20:59:15,853 - agent - INFO -vector_store.py:81 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\扫地机器人100问2.txt内容加载成功
+2026-04-21 20:59:20,784 - agent - INFO -vector_store.py:81 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\扫拖一体机器人100问.txt内容加载成功
+2026-04-21 20:59:28,951 - agent - INFO -vector_store.py:81 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\故障排除.txt内容加载成功
+2026-04-21 20:59:34,189 - agent - INFO -vector_store.py:81 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\维护保养.txt内容加载成功
+2026-04-21 20:59:38,598 - agent - INFO -vector_store.py:81 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\选购指南.txt内容加载成功
+2026-04-21 21:00:15,170 - agent - ERROR -file_handler.py:33 - [listdir_with_allowed_type]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data不是文件夹
+2026-04-21 21:08:13,965 - agent - ERROR -file_handler.py:33 - [listdir_with_allowed_type]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data不是文件夹
+2026-04-21 21:09:18,751 - agent - ERROR -file_handler.py:33 - [listdir_with_allowed_type]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data不是文件夹
+2026-04-21 21:14:46,079 - agent - ERROR -vector_store.py:83 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\扫地机器人100问.pdf加载失败：`pypdf` package not found, please install it with `pip install pypdf`
+Traceback (most recent call last):
+  File "D:\code\python\AI大模型RAG与智能体开发\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 359, in lazy_parse
+    import pypdf
+ModuleNotFoundError: No module named 'pypdf'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "D:\code\python\AI大模型RAG与智能体开发\Agent项目\rag\vector_store.py", line 67, in load_document
+    documents: list[Document] = get_file_documents(path)
+                                ~~~~~~~~~~~~~~~~~~^^^^^^
+  File "D:\code\python\AI大模型RAG与智能体开发\Agent项目\rag\vector_store.py", line 50, in get_file_documents
+    return pdf_loader(read_path)
+  File "D:\code\python\AI大模型RAG与智能体开发\Agent项目\utils\file_handler.py", line 43, in pdf_loader
+    return PyPDFLoader(filepath, passwd).load()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\code\python\AI大模型RAG与智能体开发\.venv\Lib\site-packages\langchain_core\document_loaders\base.py", line 43, in load
+    return list(self.lazy_load())
+  File "D:\code\python\AI大模型RAG与智能体开发\.venv\Lib\site-packages\langchain_community\document_loaders\pdf.py", line 305, in lazy_load
+    yield from self.parser.lazy_parse(blob)
+  File "D:\code\python\AI大模型RAG与智能体开发\.venv\Lib\site-packages\langchain_community\document_loaders\parsers\pdf.py", line 361, in lazy_parse
+    raise ImportError(
+        "`pypdf` package not found, please install it with `pip install pypdf`"
+    )
+ImportError: `pypdf` package not found, please install it with `pip install pypdf`
+2026-04-21 21:14:46,083 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-04-21 21:14:46,084 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-04-21 21:14:46,085 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\故障排除.txt内容已经存在知识库内，跳过
+2026-04-21 21:14:46,085 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\维护保养.txt内容已经存在知识库内，跳过
+2026-04-21 21:14:46,086 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\选购指南.txt内容已经存在知识库内，跳过
+2026-04-21 21:15:52,481 - agent - INFO -vector_store.py:81 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\扫地机器人100问.pdf内容加载成功
+2026-04-21 21:15:52,482 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\扫地机器人100问2.txt内容已经存在知识库内，跳过
+2026-04-21 21:15:52,482 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\扫拖一体机器人100问.txt内容已经存在知识库内，跳过
+2026-04-21 21:15:52,483 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\故障排除.txt内容已经存在知识库内，跳过
+2026-04-21 21:15:52,483 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\维护保养.txt内容已经存在知识库内，跳过
+2026-04-21 21:15:52,483 - agent - INFO -vector_store.py:63 - [加载知识库]D:\code\python\AI大模型RAG与智能体开发\Agent项目\data\选购指南.txt内容已经存在知识库内，跳过
